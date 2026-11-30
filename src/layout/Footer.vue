@@ -1,5 +1,5 @@
 <template>
-  <v-footer app height="60px">
+  <v-footer app border="t" height="60px">
     <p class="mx-auto">&copy;&nbsp;{{ t('name') }}&nbsp;-&nbsp;{{ year }}</p>
   </v-footer>
 </template>
