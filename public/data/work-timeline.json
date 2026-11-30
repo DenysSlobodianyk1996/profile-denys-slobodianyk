@@ -2,14 +2,14 @@
   {
     "company": {
       "name": "ProCoders, Lisbon (Portugal, Kharkiv). Remote",
-      "timeline": "X months (Aug 2026 - today)",
-      "position": "Senior Frontend Engineer (Angular 19-21)"
+      "timeline": "Aug 2026 - Present",
+      "position": "Senior Frontend Engineer (Angular 19-22)"
     },
     "projects": [
       {
         "name": "Krutch",
-        "timeline": "X months",
-        "description": "Sales management CRM. Maintaining the product and developing new features. Code review, refactoring, migration from RxJS to Signals. AI-assisted development with Claude Code: MCP usage and creating AI skills for faster development. Coordination with the backend team. Preparing feature requirements, assumptions and estimates for startup-like applications. Communication with a USA client.",
+        "timeline": "Since Aug 2026",
+        "description": "Sales management CRM. Maintaining the product and developing new features. Code review, refactoring, migration from RxJS to Signals. AI-assisted development with Claude Code: MCP usage and creating AI skills for faster development. Preparing feature requirements, assumptions and estimates for startup-like applications. Communication with a USA client. Team on the client side: 2 BE, 1 Designer, 1 QA and 2 FE developers.",
         "skills": ["Angular 19", "SCSS", "Custom components", "Unit testing", "Signals", "Claude Code", "MCP", "AI skills"]
       }
     ]
@@ -18,19 +18,19 @@
     "company": {
       "name": "The Frontend Company, USA. (AVA.codes, Kyiv)",
       "timeline": "6 years (May 2020 - April 2026)",
-      "position": "Senior Web developer (Angular 8-21, React.js).\nPreviously: Junior → Middle → Senior"
+      "position": "Senior Frontend Engineer (Angular 8-22, React.js).\nPreviously: Junior → Middle → Senior"
     },
     "projects": [
       {
         "name": "Aifora",
         "timeline": "2.5 years",
-        "description": "Forecast system for shops. Developed various stepper forms and migrated Angular from v9 to v21. Direct English communication with the customer team: Product Owner, Engineering Manager, Designer, QA, BE, Data Science and other FE developers on the customer side. Key FE developer in the team: mentoring, following Agile, OKR planning, organizing the release process, following Git flow, proposing solutions for issues and new features.",
-        "skills": ["Angular 10-21", "AgGrid", "SASS", "Angular Material", "PrimeNg", "Tailwind", "Chart.js", "Unit testing", "Git flow", "Stepper forms", "Migrated Angular from v9 to v21", "Mentoring", "Agile", "OKR", "Organize Release process"]
+        "description": "Forecast system for shops. Direct English communication with the customer team: 1 Product Owner, 1 Engineering Manager, 2 Designers, 3 QA, 2 BE, 3 Data Science and 3 FE developers on the customer side. Key FE developer in the team: mentoring, following Agile, OKR planning, organizing the release process, following Git flow, proposing solutions for issues and new features. Migrated Angular from v9 to v22: project refactoring, fixing library issues, replacing Angular Material components with PrimeNG to simplify the UI/UX. Developed various stepper forms, new user flows and heavy AgGrid tables.",
+        "skills": ["Angular 10-22", "AgGrid", "SASS", "Angular Material", "PrimeNg", "Tailwind", "Chart.js", "Unit testing", "Git flow", "Stepper forms", "Migrated Angular from v9 to v22", "Angular Material → PrimeNG", "Mentoring", "Agile", "OKR", "Organize Release process"]
       },
       {
         "name": "Skill Director",
         "timeline": "2.5 years",
-        "description": "Assessment CRM for employees and their managers, development plans for them and a back office for admins - all in one system. Key developer on the project: led other developers, direct communication with the client and designer from the USA. Developed the system from scratch and maintained it, migrated Angular from v8 to v16 (the latest at that time). Proposed features, resolved issues, communicated with BE developers, planned feature scope and estimates.",
+        "description": "Assessment CRM for employees and their managers, development plans for them and a back office for admins - all in one system. Key developer on the project: led 5 FE developers, direct communication with the client and designer from the USA. Developed the system from scratch and maintained it, migrated Angular from v8 to v16. Proposed features, resolved issues, communicated with 2 BE developers, planned feature scope and estimates.",
         "skills": ["Angular 8 - 16", "SCSS", "ngRx", "Kendo UI", "RxJS", "Error handler", "Notifications", "JWT Auth", "Api mapper", "Reusable templates", "Web Speech API", "Migrated Angular from v8 to v16"]
       },
       {
@@ -48,7 +48,7 @@
       {
         "name": "Repon",
         "timeline": "6 months",
-        "description": "Admin dashboards, Entities CRUD. Image overlays / comments over images. Custom table filters.",
+        "description": "Admin dashboards, Entities CRUD. Image overlays / comments over images. Custom table filters. English communication with customers.",
         "skills": ["Angular 14", "Bootstrap", "SCSS", "Flex", "Custom fields"]
       },
       {
@@ -69,7 +69,7 @@
     "company": {
       "name": "Global Teams, Tel Aviv. (Quant Development, Kyiv)",
       "timeline": "4 months (Nov 2019 - Mar 2020)",
-      "position": "Junior Web developer (Angular 8)"
+      "position": "Junior Frontend Engineer (Angular 8)"
     },
     "projects": [
       {
@@ -84,7 +84,7 @@
     "company": {
       "name": "SkySoft.tech, Vinnytsia",
       "timeline": "1 year 10 months (Jan 2018 - Nov 2019)",
-      "position": "Junior Web developer (Angular 5-8, .Net)"
+      "position": "Junior Frontend Engineer (Angular 5-8, .Net)"
     },
     "projects": [
       {
@@ -96,7 +96,7 @@
       {
         "name": "Snaptivity",
         "timeline": "6 months",
-        "description": "Photo gallery, management photos (crop, pinch, pan, share to social media). Management of photos (CRUD photos, add overlays). Management of cameras and their photos.",
+        "description": "Photo gallery, management photos (crop, pinch, pan, share to social media). Management of photos (CRUD photos, add overlays). Management of cameras and their photos. English communication with customers.",
         "skills": ["Angular 7", "Ngx-Rocket", "SCSS", "panzoom.js", "AWS AppSync + Apollo"]
       },
       {

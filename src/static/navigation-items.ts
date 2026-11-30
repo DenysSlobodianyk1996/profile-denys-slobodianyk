@@ -19,4 +19,10 @@ export const NAVIGATION_ITEMS: NavigationItemModel[] = [
     path: '/work-timeline',
     icon: 'mdi-account-group',
   },
+  {
+    id: 'personal-projects',
+    title: 'personalProjects.title',
+    path: '/projects',
+    icon: 'mdi-rocket-launch-outline',
+  },
 ]

@@ -1,4 +1,5 @@
 import type { PersonalInfoModel } from '@/pages/personal-info/models'
+import type { PersonalProjectsModel } from '@/pages/personal-projects/models'
 import type { SkillsModel } from '@/pages/skills/models'
 import type { WorkTimelineDetailModel } from '@/pages/work-timeline/models'
 import axios from 'axios'
@@ -23,5 +24,8 @@ export const dataService = {
   },
   getWorkTimelineDetails () {
     return dataApi.get<WorkTimelineDetailModel[]>('/work-timeline.json').then(response => response.data)
+  },
+  getPersonalProjects () {
+    return dataApi.get<PersonalProjectsModel>('/personal-projects.json').then(response => response.data)
   },
 }

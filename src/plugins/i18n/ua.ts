@@ -24,6 +24,10 @@ export default {
     title: 'Досвід роботи',
     projects: 'Проекти',
   },
+  personalProjects: {
+    title: 'Особисті проекти',
+    allOnGithub: 'Усі репозиторії на GitHub',
+  },
   email: {
     subject: 'Тема',
     body: 'Повідомлення',

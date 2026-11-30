@@ -24,6 +24,10 @@ export default {
     title: 'Work Timeline',
     projects: 'Projects',
   },
+  personalProjects: {
+    title: 'Personal Projects',
+    allOnGithub: 'All repositories on GitHub',
+  },
   email: {
     subject: 'Subject',
     body: 'Body',
