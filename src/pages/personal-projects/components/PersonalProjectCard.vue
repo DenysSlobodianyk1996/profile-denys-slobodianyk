@@ -24,7 +24,9 @@
       </v-chip-group>
     </v-card-text>
 
-    <v-card-actions class="flex flex-wrap gap-2 px-4 pb-4">
+    <v-divider />
+
+    <v-card-actions class="flex flex-wrap gap-2 px-4 py-3">
       <v-btn
         v-for="link in project.links"
         :key="link.href"
