@@ -1,4 +1,5 @@
 import type { PersonalInfoModel } from '@/pages/personal-info/models'
+import type { PersonalProjectsModel } from '@/pages/personal-projects/models'
 import type { SkillsModel } from '@/pages/skills/models'
 import type { WorkTimelineDetailModel } from '@/pages/work-timeline/models'
 import { defineStore } from 'pinia'
@@ -9,6 +10,7 @@ export const useDataStore = defineStore('data', {
     personalInfo: PersonalInfoModel
     skills: SkillsModel
     workTimelineDetails: WorkTimelineDetailModel[]
+    personalProjects: PersonalProjectsModel
   }>{
     usedLibs: [],
     personalInfo: {
@@ -17,6 +19,10 @@ export const useDataStore = defineStore('data', {
     },
     skills: {},
     workTimelineDetails: [],
+    personalProjects: {
+      href: '',
+      items: [],
+    },
   }),
   actions: {
     setUsedLibs (usedLibs: string[]) {
@@ -30,6 +36,9 @@ export const useDataStore = defineStore('data', {
     },
     setWorkTimelineDetails (workTimelineDetails: WorkTimelineDetailModel[]) {
       this.workTimelineDetails = workTimelineDetails
+    },
+    setPersonalProjects (personalProjects: PersonalProjectsModel) {
+      this.personalProjects = personalProjects
     },
   },
 })

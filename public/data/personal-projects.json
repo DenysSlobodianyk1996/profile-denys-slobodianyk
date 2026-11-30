@@ -1,0 +1,68 @@
+{
+  "href": "https://github.com/DenysSlobodianyk1996",
+  "items": [
+    {
+      "name": "Digital Signature Field",
+      "type": "npm library (Web Component + Angular)",
+      "description": "A hand-drawn signature as a real form field. It is a framework-free Web Component with an Angular wrapper and works in Angular (signal, reactive and template-driven forms), React, Vue and plain HTML. It draws with native Pointer Events and has no dependencies. It has undo/redo, gives SVG, PNG or JSON output, can be styled inside its Shadow DOM, and is accessible. It is released to npm from CI with provenance. AI spec driven development.",
+      "skills": ["Web Components", "Angular", "Signal Forms", "Pointer Events", "Shadow DOM", "Accessibility", "npm", "CI/CD", "AI spec driven development"],
+      "links": [
+        { "type": "github", "title": "GitHub", "href": "https://github.com/DenysSlobodianyk1996/digital-signature-field" },
+        { "type": "site", "title": "Demo", "href": "https://denysslobodianyk1996.github.io/digital-signature-field/" },
+        { "type": "npm", "title": "npm", "href": "https://www.npmjs.com/package/@digital-signature-field/element" }
+      ]
+    },
+    {
+      "name": "Teach Clock",
+      "type": "PWA game + Android app",
+      "description": "An educational game that teaches children to read and set an analogue clock. It has four games (drag hours, drag minutes, drag arrows, set time), each in Teach and Test modes. One codebase builds both an offline PWA and an Android app (Capacitor, Google Play). Built with Vue 3, TypeScript and SVG; six languages, light and dark themes, Vitest and Playwright tests. AI spec driven development. Worked with Play Console, searching for 12 testers, resolving issues according to feedback.",
+      "skills": ["Vue 3", "TypeScript", "SVG", "PWA", "Capacitor", "Android", "Play Console", "Vitest", "Playwright", "i18n", "AI spec driven development"],
+      "links": [
+        { "type": "github", "title": "GitHub", "href": "https://github.com/DenysSlobodianyk1996/teach-clock" },
+        { "type": "site", "title": "Site", "href": "https://denysslobodianyk1996.github.io/teach-clock/" },
+        { "type": "google-play", "title": "Google Play", "href": "https://play.google.com/store/apps/details?id=app.teachclockforkids" }
+      ]
+    },
+    {
+      "name": "Dots and Boxes",
+      "type": "PWA game + Android app",
+      "description": "The classic two-player Dots and Boxes game on an N×N board (2–10), with a house rule that each new line starts from an existing one. The game is saved in the browser, the layout works on phones, and it comes in six languages. Built with Vue 3, TypeScript and Vite, as a PWA and an Android app (Capacitor). CI on GitHub Actions. AI spec driven development. Worked with Play Console, searching for 12 testers, resolving issues according to feedback.",
+      "skills": ["Vue 3", "TypeScript", "Vite", "PWA", "Capacitor", "Android", "Play Console", "GitHub Actions", "i18n", "AI spec driven development"],
+      "links": [
+        { "type": "github", "title": "GitHub", "href": "https://github.com/DenysSlobodianyk1996/dots-and-boxes" },
+        { "type": "site", "title": "Site", "href": "https://denysslobodianyk1996.github.io/dots-and-boxes/" },
+        { "type": "google-play", "title": "Google Play", "href": "https://play.google.com/store/apps/details?id=app.dotsandboxes" }
+      ]
+    },
+    {
+      "name": "Notes Taker",
+      "type": "PWA",
+      "description": "An installable notes app for iOS, Android and desktop. Notes are kept in folders, can be ticked off, searched, and used offline. Google sign-in with Firebase sync across devices. Built with Angular 22 (standalone components, signals, Signal Forms), Firebase Auth, Firestore and Hosting; English and Ukrainian. AI spec driven development.",
+      "skills": ["Angular 22", "Standalone components", "Signals", "Signal Forms", "PWA", "Firebase Auth", "Firestore", "Firebase Hosting", "i18n", "AI spec driven development"],
+      "links": [
+        { "type": "github", "title": "GitHub", "href": "https://github.com/DenysSlobodianyk1996/notes-taker" },
+        { "type": "site", "title": "Site", "href": "https://notes-taker-df334.web.app" }
+      ]
+    },
+    {
+      "name": "Weather App",
+      "type": "Web app",
+      "description": "Shows forecasts for up to 5 cities side by side, starting with the user's city found by IP, and keeps favourite cities. Each city shows current conditions, today as a table and a Chart.js chart, and a 5-day view. Built with Vue 3, TypeScript and Vite on the OpenWeatherMap and Geoapify APIs, without a UI framework; English and Ukrainian. AI spec driven development. Developed by myself, adjusted with AI later.",
+      "skills": ["Vue 3", "TypeScript", "Vite", "Chart.js", "OpenWeatherMap API", "Geoapify API", "i18n"],
+      "links": [
+        { "type": "github", "title": "GitHub", "href": "https://github.com/DenysSlobodianyk1996/weather-app" },
+        { "type": "site", "title": "Site", "href": "https://denysslobodianyk1996.github.io/weather-app/" }
+      ]
+    },
+    {
+      "name": "CV Profile",
+      "type": "Web app (this site)",
+      "description": "My personal CV website, built with Vue 3, Vuetify, TypeScript, Tailwind CSS and Vue I18n. Developed by myself, adjusted with AI later.",
+      "skills": ["Vue 3", "Vuetify", "TypeScript", "Tailwind CSS", "Vue I18n", "Pinia"],
+      "links": [
+        { "type": "github", "title": "GitHub", "href": "https://github.com/DenysSlobodianyk1996/profile-denys-slobodianyk" },
+        { "type": "site", "title": "Site", "href": "https://denysslobodianyk1996.github.io/profile-denys-slobodianyk/" }
+      ]
+    }
+  ]
+}

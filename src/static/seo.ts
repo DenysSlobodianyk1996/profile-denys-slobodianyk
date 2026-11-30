@@ -4,7 +4,7 @@
 // time and hands the result to the app as the `virtual:seo` module.
 // Node imports this file directly, so keep it free of runtime imports.
 
-export type SeoRouteId = 'personal-info' | 'skills' | 'work-timeline'
+export type SeoRouteId = 'personal-info' | 'skills' | 'work-timeline' | 'personal-projects'
 
 export interface SeoRouteModel {
   path: string
@@ -72,6 +72,7 @@ export const SEO_PATHS: Record<SeoRouteId, string> = {
   'personal-info': '/',
   'skills': '/skills',
   'work-timeline': '/work-timeline',
+  'personal-projects': '/projects',
 }
 
 // Other skills.json groups that are frameworks, with their display names.
@@ -98,13 +99,12 @@ export function buildSeo (skills: SeoSkillsData, personalInfo: SeoPersonalInfoDa
   const frameworks = Object.keys(SECONDARY_FRAMEWORKS)
     .filter(key => skills[key])
     .map(key => SECONDARY_FRAMEWORKS[key]!)
-  // Positioning titles after the lead one (positionDetails[0], which SEO_JOB_TITLE names), in
-  // order: "Senior Frontend Developer", "Middle React Developer", ... They go into keywords
-  // only: in the descriptions they would push past the ~160 characters search results show.
+  // Positioning titles from the CV header, in order: "Senior Frontend Engineer (Angular)",
+  // "Frontend Engineer (React, Vue)", ... They sit next to SEO_JOB_TITLE in keywords only:
+  // in the descriptions they would push past the ~160 characters search results show.
   const otherPositions = (personalInfo.positionDetails ?? [])
-    .slice(1)
     .map(entry => entry.desciption ?? '')
-    .filter(Boolean)
+    .filter(position => position && position !== SEO_JOB_TITLE)
   const address = parseAddress(personalInfo)
   const location = address ? `Open to remote work, based in ${address.country}.` : 'Open to remote work.'
 
@@ -154,6 +154,11 @@ export function buildSeo (skills: SeoSkillsData, personalInfo: SeoPersonalInfoDa
           `Work history of ${SEO_AUTHOR}, ${SEO_JOB_TITLE}${years ? `: ${years} years of Angular projects` : ''} and framework upgrades.`,
           location,
         ].filter(Boolean).join(' '),
+      },
+      'personal-projects': {
+        path: SEO_PATHS['personal-projects'],
+        title: `Personal Projects — ${SEO_JOB_TITLE} | ${SEO_AUTHOR}`,
+        description: `Personal projects of ${SEO_AUTHOR}, ${SEO_JOB_TITLE}: an Angular npm library, PWA games published on Google Play, and Angular and Vue apps, with source code on GitHub.`,
       },
     },
   }

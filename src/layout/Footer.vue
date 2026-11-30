@@ -1,5 +1,9 @@
 <template>
-  <v-footer app height="60px">
+  <v-footer
+    app
+    class="border-t border-solid border-[rgba(var(--v-border-color),var(--v-border-opacity))]"
+    height="60px"
+  >
     <p class="mx-auto">&copy;&nbsp;{{ t('name') }}&nbsp;-&nbsp;{{ year }}</p>
   </v-footer>
 </template>

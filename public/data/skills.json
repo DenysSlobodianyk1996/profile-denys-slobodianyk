@@ -1,7 +1,7 @@
 {
   "angular": {
-    "description": "As the key frontend developer, I upgraded Angular from v9 to v21 on the Aifora forecasting system and from v8 to v16 on Skill Director, an assessment CRM I built from scratch. I'm now moving the Krutch sales CRM from RxJS to Signals on Angular 19.",
-    "version": "5 - 21",
+    "description": "As the key frontend developer, I upgraded Angular from v9 to v22 on the Aifora forecasting system and from v8 to v16 on Skill Director, an assessment CRM I built from scratch. I'm now moving the Krutch sales CRM from RxJS to Signals on Angular 19.",
+    "version": "5 - 22",
     "yearsExperience": 8,
     "skills": [
       "RxJS",
@@ -14,9 +14,16 @@
       "Angular Animation",
       "Jasmine",
       "Jest",
-      "ngMocks"
+      "ngMocks",
+      "REST APIs",
+      "GraphQL",
+      "CI/CD",
+      "Responsive design",
+      "Accessibility",
+      "Performance optimization",
+      "Standalone components"
     ],
-    "additionalInfo": "Angular Major updates - Update for projects Angular 8 to 16; 9 to 21 with continuous support.\nMigration from Angular Material to PrimeNg components (replacement)."
+    "additionalInfo": "Angular Major updates - Update for projects Angular 8 to 16; 9 to 22 with continuous support.\nMigration from Angular Material to PrimeNg components (replacement)."
   },
   "react": {
     "description": "On Pododesk, a medical calendar app I supported for 2 years, I migrated the codebase from JSX to TSX and mentored other developers. On Agorate I built stepper forms with Formik and Chakra UI.",
@@ -96,7 +103,11 @@
       "Miro",
       "Slack",
       "VS Code",
-      "Figma"
+      "Copilot",
+      "ChatGPT",
+      "Figma",
+      "Play Console",
+      "Search Console"
     ]
   },
   "AI": {
@@ -109,8 +120,7 @@
       "Claude Design",
       "MCP: Figma",
       "MCP: Azure DevOps",
-      "MCP: GitHub",
-      "ChatGPT"
+      "MCP: GitHub"
     ],
     "additionalInfo": "Claude Code is my main AI tool for frontend work: planning before implementation, reusable skills, and MCP integrations with design and project-tracking tools."
   }

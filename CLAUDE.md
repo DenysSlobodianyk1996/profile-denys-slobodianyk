@@ -83,7 +83,7 @@ Two locales, `en` and `ua`, in `src/plugins/i18n/`. Only UI strings are translat
 
 Most changes to this repo are content updates, and they usually need no component changes:
 
-- Edit the relevant file in `public/data/` (`personal-info.json`, `skills.json`, `work-timeline.json`, `used-libs.json`). If the shape changes, update the matching interface in `src/pages/<page>/models/`.
+- Edit the relevant file in `public/data/` (`personal-info.json`, `skills.json`, `work-timeline.json`, `personal-projects.json`, `used-libs.json`). If the shape changes, update the matching interface in `src/pages/<page>/models/`.
 - `skills.json` is a map: each top-level key becomes a tab, its title derived from the key by splitting on `_` and capitalizing. The `angular` key is selected by default.
 - `personal-info.json` entries use the property name `desciption` (spelled that way in the model and the data); a new entry must match it.
 - The CV is `public/data/CV_Denys_S_Angular_React_Vue.pdf`. Its filename is hardcoded in `src/layout/header/DownloadCVAction.vue`, so replace the file under the same name or update that path.
