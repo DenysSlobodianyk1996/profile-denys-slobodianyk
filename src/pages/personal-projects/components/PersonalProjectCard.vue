@@ -1,5 +1,5 @@
 <template>
-  <v-card class="flex flex-col h-full" tag="article" variant="tonal">
+  <v-card class="flex flex-col h-full" tag="article">
     <v-card-item>
       <v-card-title class="whitespace-normal">
         <h2 class="text-lg md:text-xl font-bold">
