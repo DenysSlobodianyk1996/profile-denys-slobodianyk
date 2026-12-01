@@ -4,8 +4,8 @@
       <v-btn
         v-tooltip:left="t('action.contactWithMe')"
         v-bind="activatorPros"
-        color="text-blue-700"
-        icon="mdi-email"
+        icon="mdi-email-outline"
+        variant="text"
       />
     </template>
 

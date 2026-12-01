@@ -1,8 +1,9 @@
 <template>
   <v-btn
     v-tooltip:left="t('action.changeLanguage')"
-    prepend-icon="mdi-web"
-    variant="outlined"
+    prepend-icon="mdi-translate"
+    rounded="pill"
+    variant="text"
     @click="changeLanguage"
   >{{ locale.toLocaleUpperCase() }}</v-btn>
 </template>
