@@ -14,7 +14,6 @@
       <v-divider class="my-1" />
 
       <InfoAction />
-      <ThemeAction />
     </v-list>
   </v-navigation-drawer>
 </template>
@@ -23,7 +22,6 @@
   import { useI18n } from 'vue-i18n'
   import { NAVIGATION_ITEMS } from '@/static'
   import InfoAction from './InfoAction.vue'
-  import ThemeAction from './ThemeAction.vue'
 
   const { t } = useI18n()
 

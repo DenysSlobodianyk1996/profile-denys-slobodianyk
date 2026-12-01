@@ -3,7 +3,9 @@
     <v-app-bar-title :text="appBarTitle" />
     <ContactAction />
     <DownloadCVAction />
+    <v-divider class="mx-2 h-6 self-center" vertical />
     <LanguageAction />
+    <ThemeAction />
   </v-app-bar>
 </template>
 
@@ -14,6 +16,7 @@
   import ContactAction from './ContactAction.vue'
   import DownloadCVAction from './DownloadCVAction.vue'
   import LanguageAction from './LanguageAction.vue'
+  import ThemeAction from './ThemeAction.vue'
 
   const { t } = useI18n()
   const route = useRoute()

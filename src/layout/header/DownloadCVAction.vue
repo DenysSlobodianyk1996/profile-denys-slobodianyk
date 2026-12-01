@@ -1,11 +1,15 @@
 <template>
   <v-btn
     v-tooltip:left="t('action.downloadCV')"
-    color="text-green-700"
+    class="mx-1"
+    color="primary"
     download
     :href="cvPath"
-    icon="mdi-cloud-download"
+    prepend-icon="mdi-download"
+    rounded="pill"
     target="_blank"
+    text="CV"
+    variant="flat"
   />
 </template>
 
