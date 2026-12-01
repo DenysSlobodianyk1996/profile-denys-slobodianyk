@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Follow the existing code style and patterns.
 - Use npm for running project commands.
 - Keep code in TypeScript unless migration is required.
-- Do not commit or push automatically. Leave changes uncommitted in the working tree and commit or push only when explicitly asked.
+- Create a feature branch (`feat/...`, `fix/...`) and commit automatically when a change is done. Push only when explicitly asked.
 - Working in a git worktree is allowed (background jobs need one before editing).
 
 ## Commands
