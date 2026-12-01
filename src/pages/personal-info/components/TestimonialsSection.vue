@@ -11,10 +11,10 @@
         v-for="testimonial in testimonials.items"
         :key="testimonial.name"
         class="p-4"
-        variant="tonal"
       >
         <figure class="m-0 flex flex-col gap-3 h-full">
-          <blockquote class="m-0 leading-relaxed grow">“{{ testimonial.quote }}”</blockquote>
+          <v-icon aria-hidden="true" color="primary" icon="mdi-format-quote-open" size="28" />
+          <blockquote class="m-0 leading-relaxed grow">{{ testimonial.quote }}</blockquote>
 
           <figcaption class="text-sm">
             <strong>{{ testimonial.name }}</strong>,
