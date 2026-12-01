@@ -69,7 +69,7 @@ Each page is a folder under `src/pages/` with the page component, `components/`,
 
 ### Styling: Vuetify and Tailwind together
 
-Vuetify components are auto-imported by `vite-plugin-vuetify`; do not import them manually. Vuetify's own utility classes and color pack are turned off (`utilities: false` in `src/plugins/vuetify.ts`, `$utilities: false` / `$color-pack: false` in `src/styles/settings.scss`), so layout and spacing use Tailwind utility classes on Vuetify components.
+Vuetify components are auto-imported by `vite-plugin-vuetify`; do not import them manually. Vuetify's utility classes and color pack are turned off (`$utilities: false` / `$color-pack: false` in `src/styles/settings.scss`). Theme color classes stay on (`theme.utilities: true` in `src/plugins/vuetify.ts`) because the `color` prop needs them: with them off, `color="primary"` silently renders grey. Layout and spacing use Tailwind utility classes on Vuetify components.
 
 - `src/styles/layers.css` fixes the CSS cascade-layer order that lets the two libraries coexist: Tailwind utilities sit above Vuetify's components and below `vuetify-final`. Project overrides go in the `vuetify-overrides` layer (`src/styles/main.scss`).
 - `src/styles/tailwind.css` maps Tailwind theme colors to Vuetify's `--v-theme-*` variables and defines `light:` / `dark:` variants keyed to Vuetify's theme classes, so theme switching stays driven by Vuetify.

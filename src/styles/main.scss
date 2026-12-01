@@ -7,4 +7,10 @@
     margin-top: 0;
     margin-bottom: 0;
   }
+
+  // Plain text links carry the accent; Vuetify components that render <a> keep their own colors.
+  a:not(.v-btn, .v-list-item, .v-chip) {
+    color: rgb(var(--v-theme-primary));
+    font-weight: 500;
+  }
 }

@@ -19,7 +19,9 @@ function getStorageTheme (): string {
 export default createVuetify({
   theme: {
     defaultTheme: getStorageTheme(),
-    utilities: false,
+    // Generates only the theme color classes (bg-*, text-*, border-*) that the `color` prop relies on.
+    // Spacing and layout utilities stay off via $utilities in settings.scss.
+    utilities: true,
     themes: {
       light: {
         dark: false,
@@ -49,6 +51,20 @@ export default createVuetify({
           'medium-emphasis-opacity': 0.75,
         },
       },
+    },
+  },
+  // Accent the content people scan for: skill chips and the work timeline dots.
+  defaults: {
+    VChip: {
+      color: 'primary',
+      variant: 'tonal',
+    },
+    // A chip group colors unselected chips with baseColor, not color.
+    VChipGroup: {
+      baseColor: 'primary',
+    },
+    VTimelineItem: {
+      dotColor: 'primary',
     },
   },
   display: {
