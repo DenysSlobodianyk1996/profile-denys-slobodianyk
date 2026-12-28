@@ -47,7 +47,7 @@ A single-page personal profile site: Vue 3 (`<script setup>`, TypeScript), Vueti
 
 ### Bootstrap
 
-`src/main.ts` creates the app and calls `registerPlugins` from `src/plugins/index.ts`, which installs head, i18n, pinia, router and vuetify. Each plugin is configured in its own file under `src/plugins/`. `src/App.vue` composes the shell from `src/layout/` (header, navigation rail, main with `<router-view>`, footer), sets the SEO/Open Graph meta tags, and persists theme and locale to `localStorage` (keys in `src/static/storage-keys.ts`). The vuetify and i18n plugins read those same keys on startup to restore the choice.
+`src/main.ts` creates the app and calls `registerPlugins` from `src/plugins/index.ts`, which installs head, i18n, pinia, router and vuetify. Each plugin is configured in its own file under `src/plugins/`. `src/App.vue` composes the shell from `src/layout/` (header, navigation rail, main with `<router-view>`, footer), sets the SEO/Open Graph meta tags, and persists the theme to `localStorage` (key in `src/static/storage-keys.ts`). The vuetify plugin reads that same key on startup to restore the choice.
 
 ### Content is data, not code
 
@@ -77,16 +77,16 @@ Vuetify components are auto-imported by `vite-plugin-vuetify`; do not import the
 
 ### i18n
 
-Two locales, `en` and `ua`, in `src/plugins/i18n/`. Only UI strings are translated; the JSON content in `public/data/` is English only. The language button cycles through `availableLocales`, so a new locale only needs a file and an entry in `messages`.
+The site is English only. vue-i18n holds the UI strings in one place, `src/plugins/i18n/en.ts`; there is no language switch.
 
 ## Updating profile content
 
 Most changes to this repo are content updates, and they usually need no component changes:
 
 - Edit the relevant file in `public/data/` (`personal-info.json`, `skills.json`, `work-timeline.json`, `personal-projects.json`, `used-libs.json`). If the shape changes, update the matching interface in `src/pages/<page>/models/`.
-- `skills.json` is a map: each top-level key becomes a tab, its title derived from the key by splitting on `_` and capitalizing. The `angular` key is selected by default.
+- `skills.json` is a map: each top-level key becomes a card on the Skills page, in file order, its title derived from the key by splitting on `_` and capitalizing. The card's icon and grid width come from `SKILL_LAYOUT` in `src/pages/skills/SkillPage.vue`; a key missing there gets the default layout.
 - `personal-info.json` entries use the property name `desciption` (spelled that way in the model and the data); a new entry must match it.
 - The CV is `public/data/CV_Denys_S_Angular_React_Vue.pdf`. Its filename is hardcoded in `src/layout/header/DownloadCVAction.vue`, so replace the file under the same name or update that path.
 - SEO text follows the JSON: years, Angular version, the first Angular skills in `skills.json` (their order matters), and the "Based in …" location in `personal-info.json` feed titles, descriptions, keywords and JSON-LD. Only the positioning wording (name, "Senior Angular Developer") is in `src/static/seo.ts`.
 - Whenever the content of `personal-info.json` or `skills.json` changes, set `dateModified` at the top of `personal-info.json` to today's date (`YYYY-MM-DD`). It becomes the ProfilePage `dateModified` in the JSON-LD and is edited by hand on purpose: CI checks out with depth 1, so git history cannot supply it.
-- Any new UI string needs a key in both `src/plugins/i18n/en.ts` and `src/plugins/i18n/ua.ts`.
+- Any new UI string needs a key in `src/plugins/i18n/en.ts`.

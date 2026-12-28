@@ -11,7 +11,6 @@
   import { useHead } from '@vueuse/head'
   import seo from 'virtual:seo'
   import { computed, watch } from 'vue'
-  import { useI18n } from 'vue-i18n'
   import { useRoute } from 'vue-router'
   import { useTheme } from 'vuetify'
 
@@ -20,7 +19,6 @@
   import Main from '@/layout/Main.vue'
   import Navigation from '@/layout/navigation'
   import {
-    LANGUAGE_KEY,
     SEO_IMAGE_URL,
     SEO_SITE_NAME,
     type SeoRouteId,
@@ -30,7 +28,6 @@
   } from '@/static'
 
   const theme = useTheme()
-  const i18n = useI18n()
 
   const route = useRoute()
 
@@ -73,15 +70,6 @@
     () => theme.global.name.value,
     (updatedTheme: string) => {
       localStorage.setItem(THEME_KEY, updatedTheme)
-    },
-    {
-      immediate: true,
-    },
-  )
-  watch(
-    () => i18n.locale.value,
-    (updatedLocale: string) => {
-      localStorage.setItem(LANGUAGE_KEY, updatedLocale)
     },
     {
       immediate: true,

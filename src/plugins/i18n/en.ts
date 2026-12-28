@@ -3,7 +3,6 @@ export default {
   action: {
     downloadCV: 'Download CV (.pdf)',
     contactWithMe: 'Contact with me',
-    changeLanguage: 'Change language',
     changeTheme: 'Change theme',
     info: 'Info',
   },
@@ -19,6 +18,8 @@ export default {
   },
   skills: {
     title: 'Skills',
+    years: '{count} year | {count} years',
+    version: 'v{version}',
   },
   workTimeline: {
     title: 'Work Timeline',
@@ -34,5 +35,4 @@ export default {
     send: 'Send Email',
     close: 'Close',
   },
-  search: 'Search...',
 }

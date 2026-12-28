@@ -1,1 +1,1 @@
-export { default } from './SkillDetail.vue'
+export { default } from './SkillCard.vue'

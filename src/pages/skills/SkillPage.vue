@@ -1,58 +1,54 @@
 <template>
-  <v-sheet class="flex flex-col gap-4">
-    <v-tabs
-      v-model="selectedTab"
-      class="tabs-container"
-      color="primary"
-      inset
-    >
-      <template v-for="item in skillTitles" :key="item.key">
-        <v-tab :value="item.key">
-          {{ item.title }}
-        </v-tab>
-      </template>
-    </v-tabs>
+  <v-sheet aria-labelledby="skills-title" class="flex flex-col gap-4" tag="section">
+    <h1 id="skills-title" class="text-2xl md:text-3xl font-bold leading-tight">{{ t('skills.title') }}</h1>
 
-    <v-tabs-window v-model="selectedTab" class="w-full">
-      <template v-for="(item, index) in skillTitles" :key="index">
-        <v-tabs-window-item :value="item.key">
-          <SkillDetail :skill="skills[item.key]" :title="item.title" />
-        </v-tabs-window-item>
-      </template>
-    </v-tabs-window>
+    <div class="grid md:grid-cols-6 grid-cols-1 gap-4">
+      <SkillCard
+        v-for="item in skillGroups"
+        :key="item.key"
+        :class="item.span"
+        :icon="item.icon"
+        :skill="item.skill"
+        :title="item.title"
+      />
+    </div>
   </v-sheet>
-
 </template>
 
 <script setup lang="ts">
   import { storeToRefs } from 'pinia'
-  import { computed, onMounted, ref, watch } from 'vue'
+  import { computed, onMounted } from 'vue'
+  import { useI18n } from 'vue-i18n'
   import { dataService } from '@/services'
   import { useDataStore } from '@/stores'
-  import SkillDetail from './components'
+  import SkillCard from './components'
 
+  // Icon and width (in the 6-column grid) per skills.json key. A key missing here still gets a card.
+  const DEFAULT_LAYOUT = { icon: 'mdi-star-outline', span: 'md:col-span-3 lg:col-span-2' }
+  const SKILL_LAYOUT: Record<string, typeof DEFAULT_LAYOUT> = {
+    angular: { icon: 'mdi-angular', span: 'md:col-span-6' },
+    react: { icon: 'mdi-react', span: 'md:col-span-3' },
+    vue: { icon: 'mdi-vuejs', span: 'md:col-span-3' },
+    general_tech_skills: { ...DEFAULT_LAYOUT, icon: 'mdi-code-tags' },
+    scrum: { ...DEFAULT_LAYOUT, icon: 'mdi-sync' },
+    soft_skills: { ...DEFAULT_LAYOUT, icon: 'mdi-account-heart-outline' },
+    workflow: { icon: 'mdi-tools', span: 'md:col-span-3' },
+    AI: { icon: 'mdi-robot-outline', span: 'md:col-span-6 lg:col-span-3' },
+  }
+
+  const { t } = useI18n()
   const dataStore = useDataStore()
-
-  const selectedTab = ref<string>('')
 
   // Skills logic
   const { skills } = storeToRefs(dataStore)
-  const skillTitles = computed(() => Object.keys(skills.value).map(item => {
+  const skillGroups = computed(() => Object.entries(skills.value).map(([key, skill]) => {
     return {
-      key: item,
-      title: item.split('_').map(text => `${text.charAt(0).toUpperCase()}${text.slice(1)}`).join(' '),
+      key,
+      skill,
+      title: key.split('_').map(text => `${text.charAt(0).toUpperCase()}${text.slice(1)}`).join(' '),
+      ...(SKILL_LAYOUT[key] ?? DEFAULT_LAYOUT),
     }
   }))
-
-  // setup fist tab selected based on skills list
-  watch(
-    skillTitles,
-    newSkillTitles => {
-      const angularTabIndex = newSkillTitles.findIndex(({ key }) => key === 'angular')
-      const defaultTabIndex = angularTabIndex === -1 ? 0 : angularTabIndex
-      selectedTab.value = newSkillTitles.at(defaultTabIndex)?.key || ''
-    },
-  )
 
   async function loadSkills () {
     if (Object.keys(skills.value).length > 0) {
@@ -69,12 +65,4 @@
 </script>
 
 <style lang="scss" scoped>
-  .tabs-container {
-    height: auto;
-    :deep(.v-slide-group__content) {
-      display: flex;
-      flex-wrap: wrap;
-      width: 100%;
-    }
-  }
 </style>
