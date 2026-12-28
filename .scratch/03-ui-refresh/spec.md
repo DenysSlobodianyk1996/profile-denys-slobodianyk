@@ -12,7 +12,7 @@ A recruiter opening the site meets a long bio before the name, photo and contact
 
 White cards on the off-white theme background. The home page opens with photo, name, positions, contacts and key facts; the bio moves to an "About me" card just above the recommendations. Timeline projects are separated and dated. Phones get labelled bottom navigation. The footer scrolls with the page. The info icon is gone.
 
-Already delivered on `feat/skills-cards`: Skills as cards with no tabs or search, and an English-only site.
+Already delivered in the first commit of this branch: Skills as cards with no tabs or search, and an English-only site.
 
 ## User Stories
 
@@ -52,4 +52,4 @@ Already delivered on `feat/skills-cards`: Skills as cards with no tabs or search
 
 ## Further Notes
 
-Two PRs: `feat/skills-cards` first, then `feat/ui-refresh`, which builds on it.
+One PR from `feat/ui-refresh`, which also holds the Skills cards and the English-only change.
