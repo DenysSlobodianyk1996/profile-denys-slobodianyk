@@ -15,6 +15,7 @@ export default {
     languages: 'Languages',
     education: 'Education',
     contract: 'Contract',
+    email: 'Email',
     phone: 'Phone',
   },
   testimonials: {

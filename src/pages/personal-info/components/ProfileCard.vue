@@ -66,15 +66,18 @@
     LinkedIn: { icon: 'mdi-linkedin' },
     Github: { icon: 'mdi-github', label: 'GitHub' },
     Email: { icon: 'mdi-email-outline' },
+    // The phone number's link opens Telegram.
     Phone: { icon: 'mdi-send', label: t('personalInfo.telegram') },
   }
-  // The other entries are facts; one row can group several of them. showTitle keeps the entry
+  // Entries without a link are facts, and so are Email and Phone, whose text must stay readable
+  // (build/seo-plugin.ts expects its JSON-LD facts to be visible here); one row can group several of them. showTitle keeps the entry
   // title in the text where the row label does not already say it.
   const FACTS = [
     { icon: 'mdi-map-marker-outline', label: t('personalInfo.location'), titles: ['Remote'], showTitle: true },
     { icon: 'mdi-translate', label: t('personalInfo.languages'), titles: ['English', 'Ukrainian'], showTitle: true },
     { icon: 'mdi-school-outline', label: t('personalInfo.education'), titles: ['Education'], showTitle: false },
     { icon: 'mdi-briefcase-outline', label: t('personalInfo.contract'), titles: ['Private entrepreneur'], showTitle: true },
+    { icon: 'mdi-email-outline', label: t('personalInfo.email'), titles: ['Email'], showTitle: false },
     { icon: 'mdi-phone-outline', label: t('personalInfo.phone'), titles: ['Phone'], showTitle: false },
   ]
 

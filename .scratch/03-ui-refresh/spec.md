@@ -1,6 +1,6 @@
 # UI refresh: cards, home layout, phone navigation
 
-**Status:** ready-for-agent
+**Status:** implemented on `feat/ui-refresh`, not merged
 
 Design (approved 2026-12-28): https://claude.ai/artifact/SEwxR7skKXWo2pQuDcUM8C (private to the owner)
 
@@ -32,7 +32,7 @@ Already delivered on `feat/skills-cards`: Skills as cards with no tabs or search
 ## Implementation Decisions
 
 - Page containers are transparent, so the theme background shows. Cards get one shared look (flat, thin border, 12px corners) from the Vuetify defaults, not per card.
-- The shape of the personal info data does not change, because the SEO build reads it by entry title. The page decides placement: an entry with a link is a contact button; the rest are facts. A small map gives icons, labels and grouping (English and Ukrainian become "Languages"). The phone number is both: its link is the Telegram button, its text a fact. An entry the map does not know is still shown.
+- The shape of the personal info data does not change, because the SEO build reads it by entry title. The page decides placement: an entry with a link is a contact button; the rest are facts. A small map gives icons, labels and grouping (English and Ukrainian become "Languages"). Phone and email are both: the link is a button (Telegram for the phone), the text a fact. An entry the map does not know is still shown.
 - Navigation renders the same navigation items as a rail from the `md` breakpoint up and as bottom navigation below it. Items gain a short label for the bottom bar.
 - The footer is part of the page flow, inside the main area.
 - The info icon goes together with everything that exists only for it: the panel, its strings, its store field, its service call and its data file.
@@ -42,7 +42,7 @@ Already delivered on `feat/skills-cards`: Skills as cards with no tabs or search
 
 - One seam: the built, prerendered site. A good check looks at what a visitor or crawler gets, not at component internals. The repo has no test runner, and this work does not add one.
 - `npm run type-check`, `npm run lint` and `npm run build`; prerender fails on console errors and missing data.
-- In a browser, on all four pages at 390, 900 and 1280px, light and dark: no sideways scroll, no clipped text, the right navigation for the width, a footer that is not fixed, bio after contacts and before recommendations, and all links intact.
+- In a browser, on all four pages at 360, 375, 390, 900 and 1280px, light and dark: no sideways scroll, no clipped text, the right navigation for the width, a footer that is not fixed, bio after contacts and before recommendations, and all links intact.
 
 ## Out of Scope
 
