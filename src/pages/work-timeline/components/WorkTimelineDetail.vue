@@ -5,13 +5,7 @@
     </template>
 
     <template #default>
-      <template v-if="smAndDown">
-        <v-card elevation="0">
-          <v-card-text>
-            <CompanyDetail :company="company" />
-          </v-card-text>
-        </v-card>
-      </template>
+      <CompanyDetail v-if="smAndDown" class="mb-4" :company="company" />
 
       <ProjectsDetail :projects="projects" />
     </template>

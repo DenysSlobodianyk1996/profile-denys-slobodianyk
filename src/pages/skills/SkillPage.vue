@@ -1,5 +1,5 @@
 <template>
-  <v-sheet aria-labelledby="skills-title" class="flex flex-col gap-4" tag="section">
+  <section aria-labelledby="skills-title" class="flex flex-col gap-4">
     <h1 id="skills-title" class="text-2xl md:text-3xl font-bold leading-tight">{{ t('skills.title') }}</h1>
 
     <div class="grid md:grid-cols-6 grid-cols-1 gap-4">
@@ -12,7 +12,7 @@
         :title="item.title"
       />
     </div>
-  </v-sheet>
+  </section>
 </template>
 
 <script setup lang="ts">

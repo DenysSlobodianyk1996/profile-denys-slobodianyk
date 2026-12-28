@@ -13,9 +13,6 @@ const dataApi = axios.create({
 })
 
 export const dataService = {
-  getUsedLibs () {
-    return dataApi.get<string[]>('/used-libs.json').then(response => response.data)
-  },
   getPersonalInfo () {
     return dataApi.get<PersonalInfoModel>('/personal-info.json').then(response => response.data)
   },

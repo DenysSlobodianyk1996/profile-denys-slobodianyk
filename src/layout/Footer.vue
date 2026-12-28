@@ -1,11 +1,5 @@
 <template>
-  <v-footer
-    app
-    class="border-t border-solid border-[rgba(var(--v-border-color),var(--v-border-opacity))]"
-    height="60px"
-  >
-    <p class="mx-auto">&copy;&nbsp;{{ t('name') }}&nbsp;-&nbsp;{{ year }}</p>
-  </v-footer>
+  <footer class="py-2 text-center text-sm opacity-75">&copy;&nbsp;{{ t('name') }}&nbsp;-&nbsp;{{ year }}</footer>
 </template>
 
 <script setup lang="ts">

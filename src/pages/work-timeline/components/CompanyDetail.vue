@@ -1,10 +1,9 @@
 <template>
-  <v-sheet max-width="250">
-    <h4>{{ company.name }}</h4>
-    <hr>
+  <div class="flex flex-col gap-2 md:max-w-65">
+    <h2 class="text-lg font-bold leading-snug">{{ company.name }}</h2>
+    <p class="text-sm font-medium text-primary">{{ company.timeline }}</p>
     <p class="whitespace-pre-line">{{ company.position }}</p>
-    <small><em>{{ company.timeline }}</em></small>
-  </v-sheet>
+  </div>
 </template>
 
 <script setup lang="ts">

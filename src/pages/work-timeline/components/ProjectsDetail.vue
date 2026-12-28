@@ -1,33 +1,28 @@
 <template>
-  <v-card>
-    <v-card-title>{{ t('workTimeline.projects') }}</v-card-title>
+  <v-card class="px-4 md:px-6">
+    <template v-for="(project, projectIndex) in projects" :key="project.name">
+      <v-divider v-if="projectIndex > 0" />
 
-    <v-card-text class="flex flex-col gap-2">
-      <template v-for="project in projects" :key="project.name">
-        <v-sheet>
-          <h4>{{ project.name }} - {{ project.timeline }}</h4>
-          <p>{{ project.description }}</p>
+      <article class="flex flex-col gap-3 py-5">
+        <div class="flex flex-row items-baseline justify-between gap-4">
+          <h3 class="text-lg font-bold leading-snug">{{ project.name }}</h3>
+          <span class="text-sm opacity-75 whitespace-nowrap">{{ project.timeline }}</span>
+        </div>
 
-          <v-chip-group column>
-            <v-chip
-              v-for="(value, index) in project.skills"
-              :key="index"
-            >
-              {{ value }}
-            </v-chip>
-          </v-chip-group>
-        </v-sheet>
-      </template>
-    </v-card-text>
+        <p class="max-w-4xl leading-relaxed">{{ project.description }}</p>
+
+        <div class="flex flex-row flex-wrap gap-2">
+          <v-chip v-for="value in project.skills" :key="value" size="small">{{ value }}</v-chip>
+        </div>
+      </article>
+    </template>
   </v-card>
 </template>
 
 <script setup lang="ts">
   import type { ProjectModel } from '../models'
   import { computed } from 'vue'
-  import { useI18n } from 'vue-i18n'
 
-  const { t } = useI18n()
   const props = defineProps<{
     projects: ProjectModel[]
   }>()

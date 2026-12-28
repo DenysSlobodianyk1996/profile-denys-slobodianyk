@@ -4,13 +4,18 @@ export default {
     downloadCV: 'Download CV (.pdf)',
     contactWithMe: 'Contact with me',
     changeTheme: 'Change theme',
-    info: 'Info',
   },
-  createdWith: 'Created with',
   personalInfo: {
     title: 'Personal Info',
+    shortTitle: 'Info',
     headline: 'Senior Angular Developer',
-    positions: 'Positions',
+    about: 'About me',
+    telegram: 'Telegram',
+    location: 'Location',
+    languages: 'Languages',
+    education: 'Education',
+    contract: 'Contract',
+    phone: 'Phone',
   },
   testimonials: {
     title: 'Recommendations',
@@ -23,10 +28,11 @@ export default {
   },
   workTimeline: {
     title: 'Work Timeline',
-    projects: 'Projects',
+    shortTitle: 'Work',
   },
   personalProjects: {
     title: 'Personal Projects',
+    shortTitle: 'Projects',
     allOnGithub: 'All repositories on GitHub',
   },
   email: {

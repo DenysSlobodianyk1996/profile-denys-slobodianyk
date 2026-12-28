@@ -3,7 +3,6 @@
     <Header />
     <Navigation />
     <Main />
-    <Footer />
   </v-app>
 </template>
 
@@ -14,7 +13,6 @@
   import { useRoute } from 'vue-router'
   import { useTheme } from 'vuetify'
 
-  import Footer from '@/layout/Footer.vue'
   import Header from '@/layout/header'
   import Main from '@/layout/Main.vue'
   import Navigation from '@/layout/navigation'

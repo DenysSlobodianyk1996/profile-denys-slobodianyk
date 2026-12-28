@@ -6,13 +6,11 @@ import { defineStore } from 'pinia'
 
 export const useDataStore = defineStore('data', {
   state: () => (<{
-    usedLibs: string[]
     personalInfo: PersonalInfoModel
     skills: SkillsModel
     workTimelineDetails: WorkTimelineDetailModel[]
     personalProjects: PersonalProjectsModel
   }>{
-    usedLibs: [],
     personalInfo: {
       positionDetails: [],
       additionalDetails: [],
@@ -25,9 +23,6 @@ export const useDataStore = defineStore('data', {
     },
   }),
   actions: {
-    setUsedLibs (usedLibs: string[]) {
-      this.usedLibs = usedLibs
-    },
     setPersonalInfo (personalInfo: PersonalInfoModel) {
       this.personalInfo = personalInfo
     },

@@ -47,7 +47,7 @@ A single-page personal profile site: Vue 3 (`<script setup>`, TypeScript), Vueti
 
 ### Bootstrap
 
-`src/main.ts` creates the app and calls `registerPlugins` from `src/plugins/index.ts`, which installs head, i18n, pinia, router and vuetify. Each plugin is configured in its own file under `src/plugins/`. `src/App.vue` composes the shell from `src/layout/` (header, navigation rail, main with `<router-view>`, footer), sets the SEO/Open Graph meta tags, and persists the theme to `localStorage` (key in `src/static/storage-keys.ts`). The vuetify plugin reads that same key on startup to restore the choice.
+`src/main.ts` creates the app and calls `registerPlugins` from `src/plugins/index.ts`, which installs head, i18n, pinia, router and vuetify. Each plugin is configured in its own file under `src/plugins/`. `src/App.vue` composes the shell from `src/layout/` (header, navigation, main with `<router-view>` and the footer), sets the SEO/Open Graph meta tags, and persists the theme to `localStorage` (key in `src/static/storage-keys.ts`). The vuetify plugin reads that same key on startup to restore the choice.
 
 ### Content is data, not code
 
@@ -55,13 +55,13 @@ All profile content lives in JSON files in `public/data/` and is fetched at runt
 
 1. `src/services/data-service.ts` — an axios instance pointed at `${BASE_URL}/data`, one method per JSON file.
 2. `src/stores/data-store.ts` — a single Pinia store (`useDataStore`) holding every dataset, with plain setters.
-3. Each page (or `InfoAction.vue` for `used-libs.json`) fetches in `onMounted`, skips the request when the store is already populated, and reads via `storeToRefs`.
+3. Each page fetches in `onMounted`, skips the request when the store is already populated, and reads via `storeToRefs`.
 
 The TypeScript shape of each JSON file is declared in that page's `models/` folder (`src/pages/<page>/models/`), and the service and store both import those types.
 
 ### Routes and navigation
 
-`src/static/navigation-items.ts` (`NAVIGATION_ITEMS`) is the single source for pages: the router looks up each item by `id` to get its `path` and title, and the navigation rail renders the same array. An item's `title` is an i18n key, not display text. Adding a page means adding an entry there, a route in `src/plugins/router.ts`, and a folder under `src/pages/`.
+`src/static/navigation-items.ts` (`NAVIGATION_ITEMS`) is the single source for pages: the router looks up each item by `id` to get its `path` and title, and `src/layout/navigation` renders the same array as a rail, or as bottom navigation below the `md` breakpoint. An item's `title` and `shortTitle` are i18n keys, not display text. Adding a page means adding an entry there, a route in `src/plugins/router.ts`, and a folder under `src/pages/`.
 
 ### Page folders
 
@@ -83,8 +83,9 @@ The site is English only. vue-i18n holds the UI strings in one place, `src/plugi
 
 Most changes to this repo are content updates, and they usually need no component changes:
 
-- Edit the relevant file in `public/data/` (`personal-info.json`, `skills.json`, `work-timeline.json`, `personal-projects.json`, `used-libs.json`). If the shape changes, update the matching interface in `src/pages/<page>/models/`.
+- Edit the relevant file in `public/data/` (`personal-info.json`, `skills.json`, `work-timeline.json`, `personal-projects.json`). If the shape changes, update the matching interface in `src/pages/<page>/models/`.
 - `skills.json` is a map: each top-level key becomes a card on the Skills page, in file order, its title derived from the key by splitting on `_` and capitalizing. The card's icon and grid width come from `SKILL_LAYOUT` in `src/pages/skills/SkillPage.vue`; a key missing there gets the default layout.
+- On the home page, `additionalDetails` entries with an `href` become contact buttons and the others become facts. Icons, labels and grouping per entry title are in `CONTACTS` and `FACTS` in `src/pages/personal-info/components/ProfileCard.vue`; an entry missing there still shows under its own title.
 - `personal-info.json` entries use the property name `desciption` (spelled that way in the model and the data); a new entry must match it.
 - The CV is `public/data/CV_Denys_S_Angular_React_Vue.pdf`. Its filename is hardcoded in `src/layout/header/DownloadCVAction.vue`, so replace the file under the same name or update that path.
 - SEO text follows the JSON: years, Angular version, the first Angular skills in `skills.json` (their order matters), and the "Based in …" location in `personal-info.json` feed titles, descriptions, keywords and JSON-LD. Only the positioning wording (name, "Senior Angular Developer") is in `src/static/seo.ts`.

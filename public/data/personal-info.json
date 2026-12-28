@@ -33,14 +33,18 @@
       "href": "https://www.linkedin.com/in/denys-slobodianyk-928202162/"
     },
     {
-      "title": "Phone",
-      "desciption": "(099) 260 56 00",
-      "href": "https://t.me/denysslobodianyk"
+      "title": "Github",
+      "href": "https://github.com/DenysSlobodianyk1996"
     },
     {
       "title": "Email",
       "desciption": "denys.slobodianyk@gmail.com",
       "href": "mailto:denys.slobodianyk@gmail.com?subject={subject}"
+    },
+    {
+      "title": "Phone",
+      "desciption": "(099) 260 56 00",
+      "href": "https://t.me/denysslobodianyk"
     },
     {
       "title": "Education",
@@ -49,10 +53,6 @@
     {
       "title": "Private entrepreneur",
       "desciption": "Available as a B2B contractor"
-    },
-    {
-      "title": "Github",
-      "href": "https://github.com/DenysSlobodianyk1996"
     }
   ],
   "testimonials": {
