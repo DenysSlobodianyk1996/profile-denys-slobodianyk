@@ -2,13 +2,13 @@
   {
     "company": {
       "name": "ProCoders, Lisbon (Portugal, Kharkiv). Remote",
-      "timeline": "Aug 2026 - Present",
+      "timeline": "5 months (Aug 2026 - Dec 2026)",
       "position": "Senior Frontend Engineer (Angular 19-22)"
     },
     "projects": [
       {
         "name": "Krutch",
-        "timeline": "Since Aug 2026",
+        "timeline": "5 months",
         "description": "Sales management CRM. Maintaining the product and developing new features. Code review, refactoring, migration from RxJS to Signals. AI-assisted development with Claude Code: MCP usage and creating AI skills for faster development. Preparing feature requirements, assumptions and estimates for startup-like applications. Communication with a USA client. Team on the client side: 2 BE, 1 Designer, 1 QA and 2 FE developers.",
         "skills": ["Angular 19", "SCSS", "Custom components", "Unit testing", "Signals", "Claude Code", "MCP", "AI skills"]
       }

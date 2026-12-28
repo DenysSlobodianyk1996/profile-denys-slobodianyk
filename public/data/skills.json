@@ -1,6 +1,6 @@
 {
   "angular": {
-    "description": "As the key frontend developer, I upgraded Angular from v9 to v22 on the Aifora forecasting system and from v8 to v16 on Skill Director, an assessment CRM I built from scratch. I'm now moving the Krutch sales CRM from RxJS to Signals on Angular 19.",
+    "description": "As the key frontend developer, I upgraded Angular from v9 to v22 on the Aifora forecasting system and from v8 to v16 on Skill Director, an assessment CRM I built from scratch. Most recently I was moving the Krutch sales CRM from RxJS to Signals on Angular 19.",
     "version": "5 - 22",
     "yearsExperience": 8,
     "skills": [
@@ -117,6 +117,7 @@
       "Plan mode: plan before implementation",
       "Matt Pocock's agent skills",
       "Claude Design",
+      "Resolving vibe-code slop issues",
       "MCP: Figma",
       "MCP: Azure DevOps",
       "MCP: GitHub"
