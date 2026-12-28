@@ -3,15 +3,20 @@ export default {
   action: {
     downloadCV: 'Download CV (.pdf)',
     contactWithMe: 'Contact with me',
-    changeLanguage: 'Change language',
     changeTheme: 'Change theme',
-    info: 'Info',
   },
-  createdWith: 'Created with',
   personalInfo: {
     title: 'Personal Info',
+    shortTitle: 'Info',
     headline: 'Senior Angular Developer',
-    positions: 'Positions',
+    about: 'About me',
+    telegram: 'Telegram',
+    location: 'Location',
+    languages: 'Languages',
+    education: 'Education',
+    contract: 'Contract',
+    email: 'Email',
+    phone: 'Phone',
   },
   testimonials: {
     title: 'Recommendations',
@@ -19,13 +24,16 @@ export default {
   },
   skills: {
     title: 'Skills',
+    years: '{count} year | {count} years',
+    version: 'v{version}',
   },
   workTimeline: {
     title: 'Work Timeline',
-    projects: 'Projects',
+    shortTitle: 'Work',
   },
   personalProjects: {
     title: 'Personal Projects',
+    shortTitle: 'Projects',
     allOnGithub: 'All repositories on GitHub',
   },
   email: {
@@ -34,5 +42,4 @@ export default {
     send: 'Send Email',
     close: 'Close',
   },
-  search: 'Search...',
 }

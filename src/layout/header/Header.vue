@@ -1,10 +1,9 @@
 <template>
   <v-app-bar app class="pe-2">
-    <v-app-bar-title :text="appBarTitle" />
+    <v-app-bar-title class="text-base sm:text-xl" :text="appBarTitle" />
     <ContactAction />
     <DownloadCVAction />
     <v-divider class="mx-2 h-6 self-center" vertical />
-    <LanguageAction />
     <ThemeAction />
   </v-app-bar>
 </template>
@@ -15,7 +14,6 @@
   import { useRoute } from 'vue-router'
   import ContactAction from './ContactAction.vue'
   import DownloadCVAction from './DownloadCVAction.vue'
-  import LanguageAction from './LanguageAction.vue'
   import ThemeAction from './ThemeAction.vue'
 
   const { t } = useI18n()

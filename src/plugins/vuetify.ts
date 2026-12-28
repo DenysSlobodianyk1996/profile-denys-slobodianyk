@@ -53,8 +53,14 @@ export default createVuetify({
       },
     },
   },
-  // Accent the content people scan for: skill chips and the work timeline dots.
+  // One card look for every page, and an accent on the content people scan for: skill chips
+  // and the work timeline dots.
   defaults: {
+    VCard: {
+      border: true,
+      rounded: 'xl',
+      variant: 'flat',
+    },
     VChip: {
       color: 'primary',
       variant: 'tonal',
